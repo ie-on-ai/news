@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko">
+  <title>IE on AI AX 뉴스</title>
+  <subtitle>한국 IT·사업 담당자를 위한 일일 AX 뉴스 요약</subtitle>
+  <link href="https://ie-on-ai.github.io/news/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://ie-on-ai.github.io/news/" rel="alternate" type="text/html"/>
+  <id>https://ie-on-ai.github.io/news/</id>
+  <updated>2026-12-16T00:37:25+00:00</updated>
+  <entry>
+    <title>2026년 12월 16일 (수) AX 뉴스 (12건)</title>
+    <link href="https://ie-on-ai.github.io/news/2026-12-16/" rel="alternate" type="text/html"/>
+    <id>https://ie-on-ai.github.io/news/2026-12-16/</id>
+    <updated>2026-12-16T00:37:25+00:00</updated>
+    <summary>볼보자동차, 벨기에 겐트 공장서 휴머노이드 로봇 '에이온(AEON)' 시범 운영 검증 착수 / GitHub Copilot, 클라우드 세션에서 데스크톱·브라우저 조작 '컴퓨터 유즈' 지원 발표 / 메타 AI 에이전트 '뮤즈', 카카오페이 연동으로 국내 상품 탐색부터 결제까지 확장 예정 / 중기부, 2027 일본 치바 건설기계·건설기술 전시회(CSPI 2027) 한국관 참가 지원 / 중기부, 경북 청도군 중소기업 대상 ICT·IoT·AX 스마트 기술 컨설팅·기술지도 지원</summary>
+  </entry>
+  <entry>
+    <title>2026년 12월 15일 (화) AX 뉴스 (25건)</title>
+    <link href="https://ie-on-ai.github.io/news/2026-12-15/" rel="alternate" type="text/html"/>
+    <id>https://ie-on-ai.github.io/news/2026-12-15/</id>
+    <updated>2026-12-15T00:03:08+00:00</updated>
+    <summary>아마존, 620억 파라미터 로봇 파운데이션 모델 'FAR-1' 공개…물류 로봇 500대 적용 / 완더크래프트, 휴머노이드 '캘빈' 2시간 연속 2톤 화물 이송 시연 공개 / 현대엘리베이터, 임직원 주도 AX 과제로 승강기 검사·품질 관리 도구 공개 / LG디스플레이, CES 2027서 시선추적·표정 전환 휴머노이드 얼굴용 '리얼 페이스 디스플레이' 공개 예정 / 한솔PNS, 반도체 소재 기업 이엔에프테크놀로지 울산사업장 AX 추진</summary>
+  </entry>
+  <entry>
+    <title>2026년 12월 14일 (월) AX 뉴스 (18건)</title>
+    <link href="https://ie-on-ai.github.io/news/2026-12-14/" rel="alternate" type="text/html"/>
+    <id>https://ie-on-ai.github.io/news/2026-12-14/</id>
+    <updated>2026-12-14T10:29:44+00:00</updated>
+    <summary>아마존, 620억 파라미터 로봇 파운데이션 모델 'FAR-1' 공개…물류 로봇 500대 적용 / 완더크래프트, 휴머노이드 '캘빈' 2시간 연속 2톤 화물 이송 시연 공개 / 현대엘리베이터, 임직원 주도 AX 과제로 승강기 검사·품질 관리 도구 공개 / LG디스플레이, CES 2027서 시선추적·표정 전환 휴머노이드 얼굴용 '리얼 페이스 디스플레이' 공개 예정 / GitHub Copilot CLI·SDK, 에이전트 라우팅·분류용 의사결정 모델 퍼블릭 프리뷰 공개</summary>
+  </entry>
+</feed>
