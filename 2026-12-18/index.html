@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026년 12월 18일 (금) AX 뉴스 | IE on AI</title>
+<meta name="description" content="한국 IT·사업 담당자를 위한 2026년 12월 18일 (금) AX 일일 뉴스 요약 (5건).">
+<link rel="canonical" href="https://ie-on-ai.github.io/news/2026-12-18/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323438E'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="IE on AI AX 뉴스" href="https://ie-on-ai.github.io/news/feed.xml">
+<link rel="stylesheet" href="../assets/hanji-news.css">
+<script>
+(function () {
+  var root = document.documentElement;
+  function systemTheme() {
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function readSavedMode() {
+    var s = null;
+    try {
+      s = localStorage.getItem('starlight-theme');
+      if (s !== 'light' && s !== 'dark') {
+        var legacy = localStorage.getItem('hanji-news-theme');
+        if (legacy === 'light' || legacy === 'dark') s = legacy;
+      }
+    } catch (e) {}
+    return (s === 'light' || s === 'dark') ? s : 'auto';
+  }
+  function applyMode(mode, persist) {
+    var clean = (mode === 'light' || mode === 'dark') ? mode : 'auto';
+    var resolved = clean === 'auto' ? systemTheme() : clean;
+    root.setAttribute('data-theme', resolved);
+    root.setAttribute('data-theme-mode', clean);
+    var selects = document.querySelectorAll('[data-theme-select]');
+    for (var i = 0; i < selects.length; i++) {
+      if (selects[i].value !== clean) selects[i].value = clean;
+    }
+    if (persist) {
+      var stored = clean === 'auto' ? '' : clean;
+      try {
+        localStorage.setItem('starlight-theme', stored);
+        localStorage.setItem('hanji-news-theme', stored);
+      } catch (e) {}
+    }
+  }
+  applyMode(readSavedMode(), false);
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq.addEventListener) {
+      mq.addEventListener('change', function () {
+        if ((root.getAttribute('data-theme-mode') || 'auto') === 'auto') applyMode('auto', false);
+      });
+    }
+  }
+  window.setHanjiTheme = function (mode) { applyMode(mode, true); };
+  window.toggleHanjiTheme = function () {
+    var cur = root.getAttribute('data-theme') || systemTheme();
+    applyMode(cur === 'dark' ? 'light' : 'dark', true);
+  };
+  document.addEventListener('DOMContentLoaded', function () {
+    applyMode(root.getAttribute('data-theme-mode') || readSavedMode(), false);
+  });
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">콘텐츠로 이동</a><header class="site-header"><div class="header-bar"><div class="title-wrapper"><a class="site-title" href="https://ie-on-ai.github.io/ko/"><span translate="no">IE on AI</span></a><span class="title-sep" aria-hidden="true"></span><a class="site-subbrand" href="../">AX 뉴스</a></div><div class="right-group"><nav class="site-nav" aria-label="사이트"><a href="https://ie-on-ai.github.io/ko/production/">생산</a><a href="https://ie-on-ai.github.io/ko/simulation/">시뮬레이션</a><a href="https://ie-on-ai.github.io/ko/equipment/">설비</a><a href="https://ie-on-ai.github.io/ko/tools/">도구</a><a href="https://ie-on-ai.github.io/ko/blog/">블로그</a><a href="../" aria-current="page">AX 뉴스</a><a href="https://ie-on-ai.github.io/ko/references/">참고 문헌</a><a href="https://ie-on-ai.github.io/ko/about/">소개</a></nav><div class="prefs"><label class="theme-picker"><span class="sr-only">테마 선택</span><span class="theme-icon" aria-hidden="true"><svg class="icon-dark" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="icon-light" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="icon-auto" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select class="theme-select" data-theme-select aria-label="테마 선택" autocomplete="off" onchange="setHanjiTheme(this.value)"><option value="dark">어두운 테마</option><option value="light">밝은 테마</option><option value="auto" selected>자동</option></select><span class="theme-caret" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></span></label></div></div></div></header>
+<main id="main-content" class="page-main">
+<section class="issue-hero">
+<div class="hero-grid" aria-hidden="true"></div>
+<div class="wrap">
+<div class="hero-inner">
+<p class="hero-pill"><span class="hero-dot" aria-hidden="true"></span><span>총 5건 · 공개 출처 기반 요약 · 확인된 항목만 발행</span></p>
+<h1>2026년 12월 18일 (금) AX 뉴스</h1>
+<p class="hero-sub">한국 제조·IT·사업 담당자의 AX 의사결정을 위해 공개 출처 기사와 정부 공고를 매일 요약하고, 도입 관점과 확인할 점을 함께 정리합니다.</p>
+<div class="hero-actions">
+<a class="hero-btn hero-btn-primary" href="#sec-grants">오늘 소식 5건 읽기</a>
+<a class="hero-btn hero-btn-secondary" href="../grants/">접수 중인 지원사업 25건 보기</a>
+<a class="hero-btn hero-btn-secondary" href="https://ie-on-ai.github.io/ko/">실무 가이드 둘러보기</a>
+<a class="hero-btn hero-btn-secondary" href="../feed.xml">Atom 피드 구독</a>
+</div>
+</div>
+<ul class="section-jumps" aria-label="분야 바로가기"><li><a href="#sec-grants"><span class="jump-count">5건</span><span class="jump-label">정부 지원사업</span></a></li></ul>
+</div>
+</section>
+<div class="wrap">
+<section class="news-section" id="sec-grants" aria-labelledby="sec-h-grants"><div class="section-head"><span class="section-count">5건</span><h2 id="sec-h-grants">정부 지원사업</h2><p class="section-desc">중기부·산업부·과기정통부 AX·자동화·컨설팅 공고</p></div><div class="section-body"><ul class="story-list"><li class="story" id="nab-30269cc67d"><h3>산업통상부, WHX Dubai 2027 스마트 디지털헬스케어 기업 부스 참가 지원</h3><p class="story-summary">산업통상부「스마트 디지털헬스케어 제품 사업화 통합 지원」사업의 일환으로, 사단법인 범부처통합헬스케어협회와 사단법인 한국바이오특화센터협의회가 WHX Dubai 2027 내 창원특례시 공동관 구축 및 운영을 통해 국내 스마트 디지털헬스케어 기업의 참가를 지원합니다. 지원 방식 및 내용은 기업당 개별 부스, 기업 개별 부스 인테리어 설계 및 설치, 부스 운영에 필요한 장비 및 가구(테이블, 의자 등) 지원, 기업별 통역사 지원입니다. 신청기간은 2026.12.14 ~ 2026.12.28이며 BSMS 사업관리시스템을 통한 온라인 접수로 진행됩니다. 지원 금액이나 비율은 수집된 공고문에 별도로 기재되어 있지 않습니다.</p><p class="story-grant">마감 2026-12-28 · 주관 산업통상부 · 대상 중소기업</p><div class="story-notes"><p class="story-note"><span class="note-label">도입 관점</span><span class="note-text">ICT·AI·빅데이터·IoT 기반의 스마트 디지털헬스케어 제품이나 기술을 보유한 경우, WHX Dubai 2027 공동관 개별 부스 및 통역 지원을 통해 중동 시장에 제품과 기술을 소개하고 해외 바이어 발굴과 비즈니스 네트워크 확대를 모색하는 데 활용할 수 있습니다.</span></p><p class="story-note"><span class="note-label note-label-caveat">확인할 점</span><span class="note-text">공고문에 적힌 신청 자격은 &quot;국내에 본사를 둔 스마트 디지털헬스케어 기업&quot;입니다. 공고문 설명에 따르면 &quot;스마트 디지털헬스케어 : 의료기기 중 정보통신기술(ICT), 인공지능(AI), 빅데이터, 사물인터넷(IoT) 등을 활용하여 개인의 건강을 관리하고 의료 서비스를 개선하는 시스템과 솔루션을 통칭하며 기존의 의료 서비스와 달리 스마트 디지털헬스케어는 예방, 진단, 치료, 관리를 디지털화하여 더 효율적이고 개인화된 헬스케어를 제공&quot;합니다. 대기업·중견기업·중소기업 등 기업 규모 기준과 기타 세부 조건은 수집된 본문에 명시되어 있지 않습니다. 자격 해당 여부는 공고문으로 확인해야 합니다.</span></p></div><p class="story-sources"><a class="chip-link" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128435" rel="noopener noreferrer" target="_blank">원문: 기업마당 (2026-12-17)</a><a class="chip-link" href="https://www.bsms.or.kr/user/pbac/pbacView?SEARCH_PAGE=1&amp;SEARCH_BIAR_LARGE=&amp;SEARCH_BIAR_SMALL=&amp;SEARCH_RECEPT=&amp;SEARCH_PBAC_NO=&amp;SEARCH_PBAC_NAME=&amp;SEARCH_YEAR=&amp;PBAC_NO=PBAC00000000238#" rel="noopener noreferrer" target="_blank">신청 안내</a></p></li><li class="story" id="nab-4e10003dc2"><h3>포항테크노파크, 2028년 경북 지역 SW 서비스·선도기업 사업화 신규과제 모집</h3><p class="story-summary">과학기술정보통신부와 경상북도가 추진하는 지역균형발전특별회계 지역자율계정 국고보조사업「지역디지털기초체력지원사업」의 지역디지털기업성장지원 신규지원과제 모집 공고입니다. 사업수행기관은 포항테크노파크이며(기업마당 소관부처·지자체 표기: 중소벤처기업부), 주관기관(포항테크노파크 경북AI혁신본부)과 참여기관으로 구성된 컨소시엄 형태로 참여합니다. Track1(지역SW서비스사업화지원 사업)은 과제기획 단계부터 서비스, 테스트 현장적용, SW품질 검증, 서비스 고도화, 사업화 수출까지 사업화를 위한 단계별 맞춤형 지원을 제공합니다. Track2(지역선도기업사업화지원 사업)은 기술고도화, 국내ㆍ외 마케팅, 테스트, 기술경영 컨설팅, 투자유치 등 기업수요에 맞춤 자율형 맞춤형 지원을 제공합니다. 지원 금액, 지원 비율, 자부담 및 과제 수행기간은 수집된 공고문 본문에 기재되어 있지 않습니다. 신청기간은 2026.12.16 ~ 2027.01.18이며 포항테크노파크 온라인 접수로 진행됩니다.</p><p class="story-grant">마감 2027-01-18 · 주관 중소벤처기업부 · 대상 중소기업</p><div class="story-notes"><p class="story-note"><span class="note-label">도입 관점</span><span class="note-text">경북 도내 요건을 충족하는 기업이라면 Track1을 통해 과제기획부터 테스트 현장적용, SW품질 검증, 서비스 고도화, 사업화 수출까지 단계별 맞춤형 지원을 검토해 볼 수 있으며, Track2를 통해 기술고도화, 국내ㆍ외 마케팅, 테스트, 기술경영 컨설팅, 투자유치 등 수요 맞춤형 지원을 활용할 가능성이 있습니다. 다만 이는 공고 내용에 기반한 활용 가능성일 뿐이며, 실제 참여 가능 여부는 세부 공고문의 지원대상 기준과 컨소시엄 구성 요건 충족 여부에 따라 달라집니다.</span></p><p class="story-note"><span class="note-label note-label-caveat">확인할 점</span><span class="note-text">[Track1 (지역SW서비스사업화지원 사업)] 도내 강소디지털기업 및 초기스타트업 기업 - 주관기관(포항테크노파크 경북AI혁신본부) 및 참여기관으로 구성된 컨소시엄 / [Track2 (지역선도기업사업화지원 사업)] 도내 핵심역량을 갖춘 예비선도기업 요건을 충족하는 SW사업자 - 주관기관(포항테크노파크 경북AI혁신본부) 및 참여기관으로 구성된 컨소시엄 / ※ 자세한 지원대상 공고문 참조. 자격 해당 여부는 공고문으로 확인해야 합니다. 또한 수집된 공고문 본문에는 대기업·중견기업·중소기업 등 기업 규모 구분과 지원 금액, 지원 비율, 자부담, 수행기간이 명시되어 있지 않습니다.</span></p></div><p class="story-sources"><a class="chip-link" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128440" rel="noopener noreferrer" target="_blank">원문: 기업마당 (2026-12-17)</a><a class="chip-link" href="https://www.ptp.or.kr/main/board/view.do?menu_idx=116&amp;manage_idx=15&amp;board_idx=8294&amp;old_menu_idx=0&amp;old_manage_idx=0&amp;old_board_idx=0&amp;group_depth=0&amp;parent_idx=0&amp;group_idx=0&amp;group_ord=0&amp;search.category1=&amp;search_type=title%2Bcontent&amp;search_text=&amp;memo1=&amp;memo2=&amp;bid_search=&amp;_code_id_arr=on&amp;order_name=add_date&amp;order_type=DESC&amp;rowCount=10&amp;dtl_opt_view=false&amp;viewPage=1" rel="noopener noreferrer" target="_blank">신청 안내</a></p></li><li class="story" id="nab-4403a18e2b"><h3>산업통상부, 경기 성남시 피지컬 AI 자율실험 기반구축 시험·분석·평가·기술지도·판로 개척 지원</h3><p class="story-summary">산업통상부의 &#x27;혼합현실(Mixed Reality) 기반 피지컬AI 자율실험 기반구축&#x27;과 관련해 한국건설생활환경시험연구원이 사업수행기관으로 참여하는 맞춤형 지원사업입니다. 피지컬 AI 전문기업 육성 및 경쟁력 확보를 위해 시험ㆍ분석ㆍ평가, 기술지도, 판로 개척을 지원하며 지원 프로그램 간 중복 신청이 가능합니다. 지원 금액, 지원 비율, 세부 지원 방식(보조금·바우처 등)은 수집된 공고문 본문에 기재되어 있지 않아 첨부 공고문을 참조해야 합니다. 신청기간은 예산 소진시까지이며, 지원프로그램별 기관(1·2 한국건설생활환경시험연구원, 3 한국전자기술연구원, 4 성남산업진흥원)으로 이메일 접수합니다.</p><p class="story-grant">접수 예산 소진시까지 · 주관 산업통상부 · 대상 중소기업</p><div class="story-notes"><p class="story-note"><span class="note-label">도입 관점</span><span class="note-text">제조, 물류/배송, 의료/헬스케어, 안전, 건설, 모빌리티, 서비스 등 산업 분야에서 활용되는 AI, 자동화, 로봇 등 피지컬 AI 기술을 도입하거나 사업화를 검토하는 경우 시험ㆍ분석ㆍ평가, 기술지도, 판로 개척 지원을 활용할 가능성이 있습니다. 지원 프로그램 간 중복 신청이 가능하다고 안내되어 있어, 필요에 따라 여러 프로그램을 함께 검토해 볼 수 있습니다.</span></p><p class="story-note"><span class="note-label note-label-caveat">확인할 점</span><span class="note-text">공고문에 적힌 신청 자격은 &quot;경기 성남시 소재 피지컬 AI 기술 도입(제조기업 등) 또는 사업화 진행 기업(AI/SW 공급기업 등)&quot;이며, 대상 기술은 &quot;제조, 물류/배송, 의료/헬스케어, 안전, 건설, 모빌리티, 서비스 등 산업 全 분야에서 활용되는 AI, 자동화, 로봇 등 피지컬 AI 기술&quot;입니다. 수집된 공고문 본문에는 기업 규모, 지원 금액·비율, 자부담·매칭 비용, 컨소시엄 요건 등 세부 내용이 기재되어 있지 않으며, 자격 해당 여부는 첨부된 공고문으로 직접 확인해야 합니다.</span></p></div><p class="story-sources"><a class="chip-link" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127227" rel="noopener noreferrer" target="_blank">원문: 기업마당 (2026-10-15)</a></p></li><li class="story" id="nab-43350a9a5b"><h3>한국생산기술연구원, 시설농업 AI로봇 관련 기업 기술지도 지원</h3><p class="story-summary">한국생산기술연구원이 산업통상부 시행 「2026년 시설농업 AI로봇 실증기반 구축사업」(주관: 한국전자기술연구원)의 일환으로, 국내 시설농업 AI로봇 관련 기업 및 연관기업에 &#x27;기술지도&#x27;를 지원합니다. 지원 기관의 전문 인력을 통한 기술지도 방식이며, 지원기관 방문 또는 기업 현장 방문을 통해 진행됩니다. 신청기간은 상시 접수, 신청 방법은 이메일 접수입니다. 지원 금액, 비율, 구체적인 지원 기간은 수집된 공고 본문에 기재되어 있지 않습니다.</p><p class="story-grant">접수 상시 접수 · 주관 산업통상부 · 대상 중소기업</p><div class="story-notes"><p class="story-note"><span class="note-label">도입 관점</span><span class="note-text">시설농업 AI로봇 완제품 제조나 AI모델, 로봇 부품, 설계, SW 개발과 관련된 과제가 있다면, 지원 기관 전문 인력의 방문(지원기관 방문 또는 기업 현장 방문) 기술지도를 받아 기술적 과제를 점검하는 데 활용할 수 있을 가능성이 있습니다.</span></p><p class="story-note"><span class="note-label note-label-caveat">확인할 점</span><span class="note-text">공고문에 적힌 신청 자격은 &quot;시설농업AI로봇(본사, 공장, 연구소 등) 관련 기업 및 연관기업 ※ 연관기업: 시설농업AI로봇 완제품 제조뿐만 아니라 AI모델, 로봇 부품, 설계, SW 등을 개발하는 기업 포함&quot;입니다. 수집된 공고 본문에는 신청 가능한 기업 규모(대기업, 중견기업, 중소기업)와 세부 지원 조건이 명시되어 있지 않으며, 자격 해당 여부는 공고문으로 확인해야 합니다.</span></p></div><p class="story-sources"><a class="chip-link" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127373" rel="noopener noreferrer" target="_blank">원문: 기업마당 (2026-10-21)</a></p></li><li class="story" id="nab-0548528218"><h3>중기부, 전북 김제시 2026년 5차 지역특화형(농·식품기업) 스마트공장 구축 지원</h3><p class="story-summary">중소벤처기업부가 추진하고 전북테크노파크가 수행하는 사업으로, 정보통신기술(ICT)로 제품의 기획-설계-제조-판매 과정을 통합해 제조 공정을 최적화하는 스마트공장 구축을 지원합니다. 제품설계·생산공정 개선 등을 위한 스마트공장 솔루션 구축과 솔루션에 연동되는 자동화장비·제어기·센서 등 구축을 대상으로 하며, 기초(최대 9개월, 최대 0.8억원 이내)로 지원합니다. 신청기간은 모집 완료시까지이며, 스마트공장 사업관리 시스템을 통해 온라인으로 접수합니다.</p><p class="story-grant">접수 모집 완료시까지 · 주관 중소벤처기업부 · 대상 중소기업</p><div class="story-notes"><p class="story-note"><span class="note-label">도입 관점</span><span class="note-text">전북특별자치도 내 농·식품 제조 현장에서 스마트공장 구축이 필요한 경우, 제품설계·생산공정 개선용 스마트공장 솔루션과 연동 자동화장비·제어기·센서 도입에 기초(최대 9개월, 최대 0.8억원 이내) 지원을 활용하는 방안을 검토해 볼 수 있습니다. 이는 활용 가능성으로, 실제 적용 및 해당 여부는 공고문 확인이 필요합니다.</span></p><p class="story-note"><span class="note-label note-label-caveat">확인할 점</span><span class="note-text">신청 자격은 &quot;전북특별자치도내 중소ㆍ중견 농ㆍ식품 제조기업 중 스마트공장 구축이 필요한 제조기업&quot;입니다(공고 제목상 [전북] 김제시 2026년 5차 지역특화형(농ㆍ식품기업) 스마트공장 구축지원 사업 공고). 자격 해당 여부는 공고문으로 확인해야 합니다. 자세한 지원대상과 지원내용은 게시된 요약문에 나와 있지 않으므로 첨부 공고문(01.2026년지역특화스마트공장구축지원사업공고문(안)_5차추가모집.hwp)을 확인해야 합니다.</span></p></div><p class="story-sources"><a class="chip-link" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127380" rel="noopener noreferrer" target="_blank">원문: 기업마당 (2026-10-21)</a><a class="chip-link" href="https://www.smart-factory.kr/" rel="noopener noreferrer" target="_blank">신청 안내</a></p></li></ul><aside class="bridge-block" aria-label="관련 가이드"><div class="bridge-head"><span class="bridge-dot" aria-hidden="true"></span><p class="bridge-title">실무에서는 이렇게 적용합니다</p></div><ul class="bridge-list"><li><a class="bridge-card" href="https://ie-on-ai.github.io/ko/equipment/"><span class="bridge-link-title">설비 분석 가이드 모음</span><span class="bridge-link-note">지원사업 과제 기획 전 데이터·지표 확인</span></a></li><li><a class="bridge-card" href="https://ie-on-ai.github.io/ko/production/"><span class="bridge-link-title">생산·운영 최적화 가이드</span><span class="bridge-link-note">공정·생산 계획 과제 범위 설정 참고</span></a></li></ul></aside></div></section>
+<section class="archive-section" id="archive" aria-labelledby="archive-h"><div class="section-head"><span class="section-count">5호</span><h2 id="archive-h">지난 AX 뉴스</h2><p class="section-desc">날짜별 발행된 공개 AX 요약 아카이브</p></div><ul class="archive-list"><li><a href="../2026-12-18/" aria-current="page"><span class="archive-date-group"><span class="archive-iso">2026-12-18</span><span class="archive-ko">2026년 12월 18일 (금)</span><span class="archive-current">현재 호</span></span><span class="archive-count">5건</span></a></li><li><a href="../2026-12-17/"><span class="archive-date-group"><span class="archive-iso">2026-12-17</span><span class="archive-ko">2026년 12월 17일 (목)</span></span><span class="archive-count">10건</span></a></li><li><a href="../2026-12-16/"><span class="archive-date-group"><span class="archive-iso">2026-12-16</span><span class="archive-ko">2026년 12월 16일 (수)</span></span><span class="archive-count">13건</span></a></li><li><a href="../2026-12-15/"><span class="archive-date-group"><span class="archive-iso">2026-12-15</span><span class="archive-ko">2026년 12월 15일 (화)</span></span><span class="archive-count">25건</span></a></li><li><a href="../2026-12-14/"><span class="archive-date-group"><span class="archive-iso">2026-12-14</span><span class="archive-ko">2026년 12월 14일 (월)</span></span><span class="archive-count">18건</span></a></li></ul></section>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><div class="footer-copy"><p class="footer-brand"><span translate="no">IE on AI</span> · AX 일일 뉴스</p><p>한국 IT·사업 담당자의 AX 의사결정을 위해 매일 공개 출처 기사를 직접 요약하고 원문 링크를 연결합니다. 원문 인용은 싣지 않으며, 판단과 확인이 필요한 부분은 항목마다 명시합니다.</p><p>초안 정리와 사실 대조에 AI 도구를 활용하고, 발행 전 사람이 미리보기를 확인한 뒤 공개합니다.</p></div><div class="footer-links"><a class="chip-link" href="https://ie-on-ai.github.io/ko/">실무 가이드 홈</a><a class="chip-link" href="https://ie-on-ai.github.io/ko/blog/">블로그·연재 계획</a><a class="chip-link" href="../feed.xml">Atom 피드 (RSS)</a></div></div></footer>
+</body>
+</html>
