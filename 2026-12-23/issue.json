@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T03:14:43+00:00",
+  "item_count": 8,
+  "section_counts": {
+    "agents": 1,
+    "grants": 4,
+    "security": 1,
+    "tools": 2
+  },
+  "items": [
+    {
+      "id": "nab-f9b7e56dff",
+      "section": "agents",
+      "title": "KT·LG유플러스, 개인 AI 에이전트 '피클'과 인프라·통화 인증 협력 MOU",
+      "summary": "2026년 12월 22일 KT와 LG유플러스가 개인 AI 에이전트 스타트업 피클(Pickle)과 각각 AI·AX 사업 협력 업무협약(MOU)을 체결했다. LG유플러스는 소버린 클라우드·데이터센터·GPU 공급 및 AI 모델 서빙 지원을 예고하며, 자사 AI 통화 에이전트 '익시오(ixi-O)' 연계, U+ONE 기반 AI 커머스, B2B 통신서비스, 에이전트 간 연동 등 5개 분야를 검토하기로 했다. KT는 자사 '토큰팩토리'와 피클 서비스를 연계해 인프라 활용 효율 제고와 운영 비용 절감을 추진하는 한편, 이용자를 대신해 전화를 거는 AI 에이전트 확산에 맞춰 통신업계 공동 '발신 통화 인증·표시 체계' 마련에 협력한다. 사업·시장 측면에서는 통신사가 외부 AI 에이전트 스타트업에 GPU·서빙·토큰팩토리 등 AI 인프라와 통화·커머스 접점을 결합하는 협력 방향과 함께, 대리 발신 통화의 신뢰성·이용자 보호가 새로운 서비스 요건으로 부상했음을 보여준다. 반면 SK텔레콤은 현재 피클과 구체적으로 정해진 제휴 계획이 없다고 밝혀 통신 3사 간 외부 에이전트 제휴 행보에 차이가 나타났다.",
+      "takeaway": "AI 에이전트 서비스 운영 조직은 자체 인프라 구축 외에 통신사의 소버린 클라우드·GPU·모델 서빙 및 토큰팩토리 등 AI 인프라 연계 옵션을 검토할 수 있다. 특히 이용자를 대신해 외부로 발신하는 음성 AI 에이전트를 기획할 경우, 향후 통신업계 공동으로 논의되는 발신 통화 인증·표시 체계와 이용자 보호 요건을 초기 설계 단계부터 반영할 필요가 있다.",
+      "caveat": "이번 내용은 모두 업무협약(MOU) 단계의 지원 예정·검토·추진 계획으로, 상용 서비스 출시 시점, GPU·클라우드 공급 규모, 구체적 계약 조건은 공개되지 않았다. KT 토큰팩토리 연계를 통한 인프라 효율 향상과 운영 비용 절감, LG유플러스 익시오·커머스 연계 효과 역시 독립적으로 검증된 실측 근거가 없다. 통신업계 공동 AI 에이전트 발신 통화 인증·표시 체계 또한 기술 표준이나 타 통신사 참여 범위가 확정되지 않았으며, 본 카드는 단일 언론 보도(아이뉴스24)에 근거해 작성되었다.",
+      "has_unverified_caveat": true,
+      "sources": [
+        {
+          "publisher": "아이뉴스24",
+          "title": "KT·LGU+, AI 에이전트 '피클'과 맞손...AI·통신 사업 협력(종합)",
+          "url": "https://www.inews24.com/view/9990785",
+          "published_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "nab-4b0b992496",
+      "section": "grants",
+      "title": "충북과학기술혁신원, 충북 소부장 중소·중견기업 기술애로 현장 코칭 및 자문 지원",
+      "summary": "충청북도가 소관하고 충북과학기술혁신원이 수행하는 사업으로, 충북 내 소재한 소재·부품·장비 분야 중소·중견기업의 R&D, 기술사업화, 품질/공정 등 기술애로를 지원합니다. 기술애로신청서를 제출한 기업을 대상으로 충북 과기원 전문가 Pool 인력 또는 기업 추천 전문가가 신청기업에 현장 코칭 및 자문을 지원하며, 지원 규모는 최대 1백만원입니다. 신청기간은 선착순 접수입니다.",
+      "takeaway": "충북 지역에 본사, 지사, 공장, 연구소 등을 둔 소재·부품·장비 분야 중소·중견기업에 해당할 경우, R&D·기술사업화·품질/공정 관련 기술애로 해소를 위해 외부 전문가의 현장 코칭 및 자문(최대 1백만원)을 활용해 볼 가능성이 있습니다. 충북 과기원 전문가 Pool 인력뿐 아니라 기업 추천 전문가도 연계할 수 있어, 특정 과제에 적합한 자문 인력 활용을 검토해 볼 수 있습니다.",
+      "caveat": "공고문상 지원 대상은 '소재ㆍ부품ㆍ장비 분야 중소ㆍ중견기업' 및 '충북 내 소재한 소부장 분야 기업 본사, 지사, 공장, 연구소 등'으로 명시되어 있습니다. 실제 신청 자격 해당 여부는 공고문으로 확인해야 합니다.",
+      "has_unverified_caveat": false,
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "[충북] 2026년 소부장 지원 전문가 스테이션 운영사업 기술애로 지원 모집 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119181",
+          "published_at": "2026-03-06"
+        }
+      ],
+      "grant": {
+        "sponsor": "충청북도",
+        "executor": "충북과학기술혁신원",
+        "target": "중소기업",
+        "period": "선착순 접수",
+        "apply_url": "http://bizon.cbist.or.kr/announcement/88561"
+      }
+    },
+    {
+      "id": "nab-b13c77f021",
+      "section": "grants",
+      "title": "세종테크노파크, 세종 중소기업 기술닥터 맞춤형 컨설팅·사업화 연계 지원",
+      "summary": "세종특별자치시가 소관하고 세종테크노파크가 수행하는 사업으로, 세종지역 중소기업의 기술·경영 등 기업애로사항 해소를 위해 기술닥터(전문가)의 기업현장방문 맞춤형 컨설팅(기업당 최대 7회 이내)과 사업화 연계를 지원합니다. 기술사업화, 수출, 경영, 마케팅, AI활용 등 신청 분야 중 최대 2순위까지 신청할 수 있으며, 신청기간은 예산 소진시까지이고 세종기업지원 통합관리시스템을 통한 온라인 접수로 진행됩니다. 지원 금액이나 비율 등 세부 지원내용은 첨부 공고문을 참조해야 합니다.",
+      "takeaway": "세종 지역에 소재하며 주력산업 및 전·후방 관련 요건을 충족하는 중소기업이라면 기술사업화, 경영, 수출, 마케팅, AI활용 분야의 현장방문 전문가 컨설팅과 사업화 연계 지원을 검토해 볼 수 있습니다. 신청 분야에 AI활용이 포함되어 있어 관련 애로사항이나 과제 탐색 시 활용 가능성이 있습니다.",
+      "caveat": "공고문에 적힌 신청 자격은 '세종 내 소재한 중소기업으로 세종시 주력산업 및 전ㆍ후방 관련 기업 ※ 세종시 주력산업(의약바이오, 자동차(모빌리티), 전기ㆍ전자사업)'입니다. 세부 지원조건과 실제 자격 해당 여부는 첨부 공고문으로 확인해야 합니다.",
+      "has_unverified_caveat": false,
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "[세종] 2026년 기술닥터제 지원사업 참여기업 모집 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120414",
+          "published_at": "2026-04-06"
+        }
+      ],
+      "grant": {
+        "sponsor": "세종특별자치시",
+        "executor": "세종테크노파크",
+        "target": "중소기업",
+        "period": "예산 소진시까지",
+        "apply_url": "https://newsems.sjtp.or.kr/announcements/detail/1/?id=5"
+      }
+    },
+    {
+      "id": "nab-83b748609b",
+      "section": "grants",
+      "title": "경기도·경기테크노파크, 로봇직업교육센터 수료생 채용 인건비 및 취업박람회 부스 지원",
+      "summary": "경기도와 경기테크노파크가 경기도 내 기업의 채용 리스크와 비용을 완화하고 로봇 실무인력 확보를 지원하기 위해 「로봇직업교육센터 경기도 취업 연계 지원사업」 참여기업을 모집합니다. 수료생 채용 기업에 참여기업당 최대 3명까지 1인당 인건비(인턴) 2,100천원/월을 지원하며, 취업박람회 기업소개 및 면접 부스도 함께 지원합니다. 신청기간은 예산 소진시까지이며 경기테크노파크 사업관리시스템을 통한 온라인 접수로 신청합니다.",
+      "takeaway": "경기도 내 본사 또는 공장등록 요건과 중소·중견기업 및 업종 요건을 충족하는 경우, 로봇공정 도입·운영이나 로봇 유관 업무에 투입할 실무인력을 인턴 형태로 채용할 때 1인당 월 2,100천원(최대 3명) 규모의 인건비 부담을 완화하고 취업박람회 면접 부스를 통해 수료생 채용을 연계하는 방안을 검토해 볼 수 있습니다.",
+      "caveat": "공고문에 명시된 신청 자격은 '경기도 내 중소ㆍ중견기업(본사 또는 공장등록 기업) - 「중소기업기본법」에 따른 중소기업 및 「중견기업 성장촉진 및 경쟁력 강화에 관한 특별법」에 따른 중견기업 - 로봇공정 도입(예정), 운영 중인 제조기업 또는 로봇 유관 기업(SI기업 등)'입니다. 지원 개월 수 등 세부 조건은 게시된 요약 본문에 기재되어 있지 않으며, 자격 해당 여부는 공고문으로 확인해야 합니다.",
+      "has_unverified_caveat": false,
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "[경기] 2026년 로봇직업교육센터 취업 연계 지원사업 참여기업 모집 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121784",
+          "published_at": "2026-05-08"
+        }
+      ],
+      "grant": {
+        "sponsor": "경기도",
+        "executor": "경기테크노파크",
+        "target": "중소기업",
+        "period": "예산 소진시까지",
+        "apply_url": "https://pms.gtp.or.kr/web/business/webBusinessView.do?page=1&schStrDiv=1&b_idx=172252&schStr=&schSdt=&schEdt=&schBusinesscd=&schBusinesscdDetail=&schAreacd=&schBusinessdivcd=&schBusinessdivcdDetail=&schSupportdiv=&schCon=0&schStr2=&pageUnit=10"
+      }
+    },
+    {
+      "id": "nab-bf5890a720",
+      "section": "grants",
+      "title": "충남테크노파크, 반도체 FOWLP 소부장 기술·사업화 컨설팅 및 기술서비스 지원",
+      "summary": "충청남도가 소관하고 충남테크노파크가 수행하는 「FOWLP 소부장 테스트베드 구축」 기업지원 프로그램 공고다. 반도체 첨단 패키징 분야 기업의 기술개발 및 사업화를 위해 수요기업과 컨설팅 전문기업을 모집하며, FOWLP 산업 기술·사업화 맞춤형 지원으로 기술·사업화 컨설팅(기업당 최대 8,000천원)과 시험·평가, 기술지도, 애로기술 지원 등 기술서비스를 제공한다. 신청기간은 지원별 상이하다.",
+      "takeaway": "FOWLP 및 첨단 패키징 기술의 적용·고도화를 검토하거나 반도체 후공정·첨단 패키징 분야로의 사업 진입을 탐색할 때, 기술·사업화 컨설팅이나 시험·평가, 기술지도, 애로기술 지원 등 기술서비스를 외부 지원 프로그램 후보로 검토해 볼 수 있다.",
+      "caveat": "공고문에 적힌 신청 자격은 'FOWLP 및 첨단 패키징 기술 적용ㆍ고도화 희망 기업, 반도체 후공정ㆍ첨단 패키징 분야로의 사업 진입을 희망하는 기업(지역제한 없음)'이며 수요기업 및 컨설팅 전문기업을 모집한다. 공개된 공고 요약 본문에는 기업 규모 요건이나 세부 지원 조건이 명시되어 있지 않으므로, 실제 자격 해당 여부는 공고문으로 확인해야 한다.",
+      "has_unverified_caveat": true,
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "반도체 FOWLP 소부장 테스트베드 구축 기업지원 프로그램 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124556",
+          "published_at": "2026-07-21"
+        }
+      ],
+      "grant": {
+        "sponsor": "충청남도",
+        "executor": "충남테크노파크",
+        "target": "중소기업",
+        "period": "지원별 상이"
+      }
+    },
+    {
+      "id": "nab-21bd7aa4c1",
+      "section": "security",
+      "title": "애플, 표적 공격 악용 보고된 MobileBackup 제로데이(CVE-2026-145459) 보안 패치",
+      "summary": "애플이 아이폰·아이패드 백업 프레임워크인 MobileBackup의 고위험 제로데이 취약점(CVE-2026-145459)을 수정한 iOS 27.3.1 및 iPadOS 27.3.1 보안 업데이트를 배포했다. BleepingComputer 보도에 따르면 OpenAI의 매디 스톤(Maddie Stone)과 시티즌 랩(The Citizen Lab)의 빌 마르자크(Bill Marczak)가 발견한 이 취약점은 SQL 인젝션 결함이며, 애플 권고 기준 악의적으로 조작된 SQLite 데이터베이스 처리 시 임의 코드 실행으로 이어질 수 있다. 애플은 iOS 27.3 이전 버전에서 특정 개인을 겨냥한 고도로 정교한 공격에 해당 취약점이 악용되었을 수 있다는 보고를 인지하고 있다고 밝혔으며, 백업 중 SQLite 데이터베이스가 처리되는 폴더를 제한하는 방식으로 패치했다. 아이폰 11 이후 모델 등 구형·신형 단말 전반이 영향 범위에 포함되어 기업 IT·보안팀과 모바일 기기 관리(MDM) 운영 조직에는 즉각적인 단말 패치 준수 및 업데이트 배포 요구가 발생한다.",
+      "takeaway": "기업·기관 보안 담당자는 관리 대상 아이폰(iPhone 11 이상) 및 아이패드(iPad Pro 12.9형 4세대·11형 2세대, iPad Air 4세대, iPad 9세대, iPad mini 6세대 이상)의 OS 버전을 점검하고 iOS 27.3.1 및 iPadOS 27.3.1 신속 배포 정책을 수립할 것을 제안한다. 또한 자체 앱이나 백업 파이프라인에서 SQLite 데이터베이스를 처리하는 개발팀은 파일 처리 허용 경로 제한과 입력 검증 정책을 재점검하는 참고 사례로 활용할 수 있다.",
+      "caveat": "확보된 근거는 BleepingComputer의 단일 보도 기사 1건으로, 애플의 공식 보안 권고문 원문이나 발견자(OpenAI, The Citizen Lab)의 상세 기술 보고서 및 독립적인 재현 검증 자료는 포함되지 않았다. 실제 표적 공격의 배후 주체, 피해 규모, 구체적인 악용 체인(exploit chain)과 공격 시점 역시 공개되지 않아 애플이 밝힌 내용 외의 독립적 사실 확인에는 한계가 있다.",
+      "has_unverified_caveat": false,
+      "sources": [
+        {
+          "publisher": "BleepingComputer",
+          "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+          "published_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "nab-23820e967f",
+      "section": "tools",
+      "title": "PhysicsNeMo-Curator 소개",
+      "summary": "PhysicsNeMo-Curator는 CAE, 기상·기후, molecular dynamics 등 과학·공학 분야에서 AI-ready dataset을 구성하는 데 쓸 수 있는 ETL toolkit이라고 README에 적혀 있습니다. 입력 데이터로는 unstructured mesh(physicsnemo.mesh.Mesh), 격자형 data array(xarray.DataArray), atomic/molecular data(nvalchemi.data.AtomicData)를 지원한다고 README에 적혀 있습니다. Source → Filter → Sink 형태의 pipeline을 한 식으로 연결해 병렬 실행할 수 있으며, sequential, thread pool, process pool, Loky, Dask, Prefect backend를 지원한다고 README에 적혀 있습니다. 빠른 시작 예시에서는 ERA5Source로 기상 데이터를 읽고 DataArrayStatsFilter를 거쳐 ZarrSink로 output/dataset.zarr 경로에 저장하는 pipeline 구성을 제시합니다. 또한 Textual 기반 대화형 pipeline 마법사를 제공하는 psnc CLI 도구가 포함되어 있으며, Apache License 2.0으로 제공됩니다.",
+      "takeaway": "해석 결과를 학습용 데이터로 바꾸는 도구로, mesh 형태 시험의 앞 단계. 대응 형태는 PhysicsNeMo 카드에 있습니다.",
+      "caveat": "공개 자료 기준 소개이며 시험 결과가 아닙니다. 이 Mac에서 실행되는지 아직 확인하지 않았습니다.",
+      "has_unverified_caveat": false,
+      "sources": [
+        {
+          "publisher": "NVIDIA · GitHub",
+          "title": "PhysicsNeMo-Curator README",
+          "url": "https://github.com/NVIDIA/physicsnemo-curator",
+          "published_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "nab-4cd81bbdb1",
+      "section": "tools",
+      "title": "Kumo-TS v1.0.1 릴리스",
+      "summary": "Kumo-TS v1.0.1 릴리스 노트에 따르면, anomaly explanation 지표와 feature별 기여도, CSV 내보내기, 통합 PDF 리포트, YAML 기반 설정 및 historical attribution 기능이 추가되었습니다. Forecasting SDK에 ForecastingConfig(handle_missingness=True) 기반의 missingness-aware forecasting과 hf://nvidia/Kumo-Forecast/kumo-forecast-1.2.0 체크포인트 로딩이 추가되었으며, 이 기능은 inference 전용이고 forecasting interpretability와 결합할 수 없습니다. 저장소 이름이 Kumo-TS로, forecasting은 Kumo-Forecast로, AD Diffusion은 Kumo-Anomaly로 변경되면서 패키지명, 디렉터리, 아티팩트 접두사, 모델 참조 및 문서가 함께 갱신되었습니다. Anomaly inference는 DPM-Solver++만 사용하도록 수정되었고, 저장된 fine-tuning feature 순서와 전처리 및 window·split·scale 설정을 추론 시 반영하며, forecasting RevIN 통계를 요청 단위로 분리하고 GPU 수에 따른 diffusion 난수 동작을 제거했습니다. 알려진 문제로, 사전 학습된 anomaly inference는 reporting 또는 historical attribution이 활성화된 경우에만 timestamp와 ground-truth 열을 식별해 제외하므로 신호 열만 일관되게 입력하거나 동일한 메타데이터 설정을 유지하도록 안내하고 있습니다.",
+      "takeaway": "설비 센서 같은 다변량 시계열의 이상 탐지와 예측 도구.",
+      "caveat": "데이터 형태가 같다는 판단이며, 회사 제품이나 데이터로 시험한 결과가 아닙니다.",
+      "has_unverified_caveat": false,
+      "sources": [
+        {
+          "publisher": "NVIDIA · GitHub",
+          "title": "Kumo-TS v1.0.1 릴리스 노트",
+          "url": "https://github.com/NVIDIA/Kumo-TS/releases/tag/v1.0.1",
+          "published_at": "2026-11-11"
+        }
+      ]
+    }
+  ],
+  "open_grants": [
+    {
+      "id": "nab-271255f5d7",
+      "title": "대전테크노파크, 방산분야 특성화고 직무 체험형 인턴십 매칭 및 비용 지원",
+      "summary": "대전광역시가 소관하고 대전테크노파크가 수행하는 사업으로, 충남기계공업고등학교 취업 의사가 있는 2학년 학생과 대전 소재 방산 기업을 연계해 인턴 매칭과 비용을 지원한다. 기업당 최소 2인 이상 신청 조건으로 인턴 1인당 2,000천원을 지원하며, 세부 내역은 인턴 참여수당 500천원(1일 50천원 × 10일), 인턴 지도수당 400천원(지도 담당 직원 1인당 학생 최대 2인), 인턴십 관련 운영비 1,100천원이다. 신청기간은 2026.12.17 ~ 2026.12.28이며 대전기업정보포털에서 온라인 접수한다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "[대전] 2027년 방산분야 직무 체험형 인턴십 프로그램 참여기업 모집 공고(방산분야 협약형 특성화고 육성 지원사업)",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128455",
+          "published_at": "2026-12-18"
+        }
+      ],
+      "grant": {
+        "sponsor": "대전광역시",
+        "executor": "대전테크노파크",
+        "target": "중소기업",
+        "period": "2026-12-17 ~ 2026-12-28",
+        "deadline": "2026-12-28",
+        "apply_url": "https://www.dips.or.kr/"
+      }
+    },
+    {
+      "id": "nab-d81c7ae467",
+      "title": "해양수산부, 항만 자율하역이송장비(ALV) AX 실증사업 수행기관 선정",
+      "summary": "해양수산부가 소관하고 해양수산과학기술진흥원이 수행하는 '항만 자율하역이송장비 AX 실증사업'의 수행기관을 선정합니다. 피지컬 AI 기반 항만 ALV 설계·제작 및 현장 실증, 디지털트윈 검증 환경 구축 및 항만 통합운영 가상 검증, ALV의 항만 적용 효과 도출을 지원합니다. 지원 금액·비율 등 구체적인 재정 지원 방식은 공개 요약 공고문에 적혀 있지 않으며, 신청기간은 2026.12.28 ~ 2027.01.11로 바다봄을 통한 온라인 접수로 진행됩니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "항만 자율하역이송장비 AX 실증사업 선정계획 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128462",
+          "published_at": "2026-12-18"
+        }
+      ],
+      "grant": {
+        "sponsor": "해양수산부",
+        "executor": "해양수산과학기술진흥원",
+        "target": "중소기업",
+        "period": "2026-12-28 ~ 2027-01-11",
+        "deadline": "2027-01-11",
+        "apply_url": "https://badabom.go.kr/main/view.do"
+      }
+    },
+    {
+      "id": "nab-51944f497a",
+      "title": "산업통상부, 첨단 바이오소재·디지털헬스 기업 대상 AI 성능 시험·인허가·해외인증 지원",
+      "summary": "산업통상부가 소관하고 한국산업기술시험원이 수행하는 2026년 글로벌 진출 스마트 휴머니제이션 사업 상시 공고입니다. 첨단 바이오소재 및 디지털헬스 제품 개발 기업을 대상으로 제품 고도화(AI 성능 시험), 인허가 및 실증(국내외 인허가 대응 안전성 시험평가, 제품 맞춤형 신뢰성 평가), 펫 푸드(인허가 및 실증), 해외인증 및 사업화(국제 인증 기준 기술문서 작성, 인공지능 경영시스템 구축 등)를 지원합니다. 지원 방식(보조금·바우처 여부)과 지원 금액·비율은 공개된 공고 본문에 명시되지 않아 첨부 공고문 확인이 필요하며, 신청기간은 '모집 완료시까지'로 한국바이오특화센터협의회 사업관리시스템에서 온라인 접수합니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "2026년 글로벌 진출 스마트 휴머니제이션 사업 상시 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127511",
+          "published_at": "2026-10-28"
+        }
+      ],
+      "grant": {
+        "sponsor": "산업통상부",
+        "executor": "한국산업기술시험원",
+        "target": "중소기업",
+        "period": "모집 완료시까지",
+        "apply_url": "https://www.bsms.or.kr/user/pbac/pbacList#"
+      }
+    },
+    {
+      "id": "nab-72e89e8db7",
+      "title": "중기부, 2027년 스마트공장·로봇·데이터·R&D·피지컬AI 등 스마트 제조혁신 지원사업 통합 공고",
+      "summary": "중소벤처기업부가 주관하고 중소기업기술정보진흥원이 수행하는 「2027년 스마트 제조혁신 지원사업」의 통합 사전 안내 공고입니다. 국내 중소ㆍ중견기업의 디지털ㆍ인공지능 전환과 디지털 제조혁신을 촉진하기 위해 스마트공장 구축, 로봇 및 공정자동화 지원, 스마트공장 수준확인, 클라우드 종합솔루션, 공급기업 역량진단, 제조DX 멘토단 활용, 데이터 인프라 구축 및 제조데이터 상품 가공, 스마트제조 공정혁신 기술개발(R&D), 중소제조기업 피지컬AI 실증 등을 지원합니다. 신청기간은 세부사업별로 상이하며, 세부 지원 조건과 규모는 개별 사업공고 및 첨부 공고문을 통해 확인해야 합니다.",
+      "sources": [
+        {
+          "publisher": "중소벤처기업부 (기업마당)",
+          "title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+          "published_at": "2026-10-30"
+        }
+      ],
+      "grant": {
+        "sponsor": "중소벤처기업부",
+        "executor": "중소기업기술정보진흥원",
+        "target": "제조업",
+        "period": "세부사업별 상이",
+        "apply_url": "https://www.smart-factory.kr/"
+      }
+    },
+    {
+      "id": "nab-e3176c74ed",
+      "title": "산업통상부·충북TP, AI융합 의료기기 임상·비용효과성 실증 통합지원",
+      "summary": "산업통상부가 소관하고 충북테크노파크가 수행하는 'AI융합 의료기기 신뢰성 강화 및 성능 평가ㆍ실증 통합지원' 사업의 재공고입니다. 의료서비스 임상-비용효과성(문헌조사기반) 실증을 지원하며, 참여 병원 연계 리얼월드 데이터(RWD) 수집·분석과 비교대상 선정 및 타겟국가별 임상ㆍ비용효과성(문헌조사기반) 분석을 포함합니다. 신청기간은 상시 접수이며, 이메일 접수 후 담당자 유선 연락을 거쳐 접수번호를 배정받는 방식입니다. 지원 금액, 지원 비율, 사업 기간 및 세부 지원 방식(보조금·바우처 여부 등)은 게시된 요약 공고문에 기재되어 있지 않습니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "AI융합 의료기기 신뢰성 강화 및 성능 평가ㆍ실증 통합지원 사업 재공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128016",
+          "published_at": "2026-11-19"
+        }
+      ],
+      "grant": {
+        "sponsor": "산업통상부",
+        "executor": "충북테크노파크",
+        "target": "중소기업",
+        "period": "상시 접수"
+      }
+    },
+    {
+      "id": "nab-6425ac7a61",
+      "title": "문체부·광주정보문화산업진흥원, AI 활용·버추얼프로덕션 실감콘텐츠 고도화·실증 지원",
+      "summary": "문화체육관광부와 광주광역시, 광주정보문화산업진흥원이 광주실감콘텐츠큐브 활성화와 지역 실감콘텐츠 기업 육성을 위해 실감형 콘텐츠 제작 및 GCC VX스튜디오·실증 인프라 연계 기술을 지원합니다. 지원 분야는 지정(AI활용 콘텐츠 개발·실증지원, 기업당 200백만 원)과 고도화(버추얼프로덕션 기반 콘텐츠 고도화·실증지원, 기업당 110백만 원)로 나뉘며, 신청기간은 2026.12.11 ~ 2027.01.04이고 e나라도움을 통해 온라인으로 접수합니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "2026년 문화기술 활용 콘텐츠고도화ㆍ실증지원 사업(지정ㆍ고도화) 공고(아시아문화기술실증센터 운영기반구축)",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128482",
+          "published_at": "2026-12-21"
+        }
+      ],
+      "grant": {
+        "sponsor": "문화체육관광부",
+        "executor": "광주정보문화산업진흥원",
+        "target": "중소기업",
+        "period": "2026-12-11 ~ 2027-01-04",
+        "deadline": "2027-01-04",
+        "apply_url": "https://www.bojo.go.kr/bojo.do"
+      }
+    },
+    {
+      "id": "nab-ee02970ae2",
+      "title": "과기정통부, 협업지능 피지컬AI 제조현장 실증 R&D 컨소시엄 모집",
+      "summary": "과학기술정보통신부가 주관하고 캠틱종합기술원이 수행하는 2027년도 현장실증 R&D 지원사업으로, 「협업지능 피지컬AI 기반 SW플랫폼 연구개발 생태계 조성사업」의 핵심 연구개발 기술을 제조현장에 적용·실증하고 고도화·확산할 참여 컨소시엄을 모집합니다. 현장실증 대상 기술 지원은 프로젝트당 최대 1,000백만원(정부지원금) 기준이며, 신청기간은 2026.11.30 ~ 2027.01.08입니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "2027년 기술확산형 협업지능 피지컬AI 연구개발사업 현장실증 R&D 프로젝트 참여 컨소시엄 모집 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128479",
+          "published_at": "2026-12-21"
+        }
+      ],
+      "grant": {
+        "sponsor": "과학기술정보통신부",
+        "executor": "캠틱종합기술원",
+        "target": "중소기업",
+        "period": "2026-11-30 ~ 2027-01-08",
+        "deadline": "2027-01-08"
+      }
+    },
+    {
+      "id": "nab-39a4b82e82",
+      "title": "기후에너지환경부, 2027년 18개 환경기술개발사업 신규과제 연구개발비 지원",
+      "summary": "기후에너지환경부가 소관하고 한국환경산업기술원이 수행하는 2027년 환경기술개발사업 신규과제 추진계획 공고로, 18개 환경기술개발사업의 연구개발비를 지원한다. 신청기간은 2026.12.18 ~ 2027.02.26이며, 일반 연구개발 과제는 2027.1.18.(월) 15:00까지, 환경R&D사업화 촉진 과제는 2027.2.26.(금) 15:00까지 범부처통합연구지원시스템을 통해 온라인으로 접수한다. 구체적인 지원 금액과 비율은 본문에 기재되어 있지 않아 첨부 공고문 확인이 필요하다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "2027년 환경기술개발사업 신규과제 추진계획 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128466",
+          "published_at": "2026-12-21"
+        }
+      ],
+      "grant": {
+        "sponsor": "기후에너지환경부",
+        "executor": "한국환경산업기술원",
+        "target": "중소기업",
+        "period": "2026-12-18 ~ 2027-02-26",
+        "deadline": "2027-02-26",
+        "apply_url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025417&ancmPrg=ancmIng"
+      }
+    },
+    {
+      "id": "nab-3dd38a85ac",
+      "title": "해양수산부, 2027년 해양수산연구개발사업 신규과제 37개 연구개발비 지원 사전 통합 공고",
+      "summary": "해양수산부가 소관하고 해양수산과학기술진흥원이 수행하는 2027년도 해양수산 연구개발사업 신규과제 사전 통합 공고로, 25개 사업 37개 과제에 총 898.18억원 이내의 연구개발비를 지원합니다. 신청기간과 자세한 지원내용은 세부사업별로 상이하며, 신청은 범부처통합연구지원시스템을 통한 온라인 접수로 진행됩니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "2027년 해양수산연구개발사업 신규과제 통합 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128371",
+          "published_at": "2026-12-14"
+        }
+      ],
+      "grant": {
+        "sponsor": "해양수산부",
+        "executor": "해양수산과학기술진흥원",
+        "target": "중소기업",
+        "period": "세부사업별 상이",
+        "apply_url": "https://www.iris.go.kr/main.do"
+      }
+    },
+    {
+      "id": "nab-c100f85b63",
+      "title": "과기정통부, 「AI Co-Scientist Challenge Korea 2027」 경진대회 공고",
+      "summary": "과학기술정보통신부(공고 제2026-1157호)가 주최하고 부총리 겸 과학기술정보통신부 장관, 국가과학기술연구회 이사장, 한국과학기술연구원장 명의로 공고한 「AI Co-Scientist Challenge Korea 2027」 경진대회입니다. 수집된 웹 공고 본문에는 구체적인 지원 방식, 지원 금액·비율, 신청기간 및 마감일이 기재되어 있지 않으며, 세부 내용은 첨부된 「AI Co-Scientist Challenge Korea 2027 경진대회 공고」(hwpx·pdf·md) 파일에서 확인해야 합니다.",
+      "sources": [
+        {
+          "publisher": "과학기술정보통신부",
+          "title": "「AI Co-Scientist Challenge Korea 2027」 대회 공고",
+          "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186922",
+          "published_at": "2026-12-11"
+        }
+      ],
+      "grant": {
+        "sponsor": "과학기술정보통신부",
+        "executor": "과학기술인공지능혁신과",
+        "period": "공고문 참조"
+      }
+    },
+    {
+      "id": "nab-4b0b992496",
+      "title": "충북과학기술혁신원, 충북 소부장 중소·중견기업 기술애로 현장 코칭 및 자문 지원",
+      "summary": "충청북도가 소관하고 충북과학기술혁신원이 수행하는 사업으로, 충북 내 소재한 소재·부품·장비 분야 중소·중견기업의 R&D, 기술사업화, 품질/공정 등 기술애로를 지원합니다. 기술애로신청서를 제출한 기업을 대상으로 충북 과기원 전문가 Pool 인력 또는 기업 추천 전문가가 신청기업에 현장 코칭 및 자문을 지원하며, 지원 규모는 최대 1백만원입니다. 신청기간은 선착순 접수입니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "[충북] 2026년 소부장 지원 전문가 스테이션 운영사업 기술애로 지원 모집 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119181",
+          "published_at": "2026-03-06"
+        }
+      ],
+      "grant": {
+        "sponsor": "충청북도",
+        "executor": "충북과학기술혁신원",
+        "target": "중소기업",
+        "period": "선착순 접수",
+        "apply_url": "http://bizon.cbist.or.kr/announcement/88561"
+      }
+    },
+    {
+      "id": "nab-b13c77f021",
+      "title": "세종테크노파크, 세종 중소기업 기술닥터 맞춤형 컨설팅·사업화 연계 지원",
+      "summary": "세종특별자치시가 소관하고 세종테크노파크가 수행하는 사업으로, 세종지역 중소기업의 기술·경영 등 기업애로사항 해소를 위해 기술닥터(전문가)의 기업현장방문 맞춤형 컨설팅(기업당 최대 7회 이내)과 사업화 연계를 지원합니다. 기술사업화, 수출, 경영, 마케팅, AI활용 등 신청 분야 중 최대 2순위까지 신청할 수 있으며, 신청기간은 예산 소진시까지이고 세종기업지원 통합관리시스템을 통한 온라인 접수로 진행됩니다. 지원 금액이나 비율 등 세부 지원내용은 첨부 공고문을 참조해야 합니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "[세종] 2026년 기술닥터제 지원사업 참여기업 모집 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120414",
+          "published_at": "2026-04-06"
+        }
+      ],
+      "grant": {
+        "sponsor": "세종특별자치시",
+        "executor": "세종테크노파크",
+        "target": "중소기업",
+        "period": "예산 소진시까지",
+        "apply_url": "https://newsems.sjtp.or.kr/announcements/detail/1/?id=5"
+      }
+    },
+    {
+      "id": "nab-83b748609b",
+      "title": "경기도·경기테크노파크, 로봇직업교육센터 수료생 채용 인건비 및 취업박람회 부스 지원",
+      "summary": "경기도와 경기테크노파크가 경기도 내 기업의 채용 리스크와 비용을 완화하고 로봇 실무인력 확보를 지원하기 위해 「로봇직업교육센터 경기도 취업 연계 지원사업」 참여기업을 모집합니다. 수료생 채용 기업에 참여기업당 최대 3명까지 1인당 인건비(인턴) 2,100천원/월을 지원하며, 취업박람회 기업소개 및 면접 부스도 함께 지원합니다. 신청기간은 예산 소진시까지이며 경기테크노파크 사업관리시스템을 통한 온라인 접수로 신청합니다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "[경기] 2026년 로봇직업교육센터 취업 연계 지원사업 참여기업 모집 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121784",
+          "published_at": "2026-05-08"
+        }
+      ],
+      "grant": {
+        "sponsor": "경기도",
+        "executor": "경기테크노파크",
+        "target": "중소기업",
+        "period": "예산 소진시까지",
+        "apply_url": "https://pms.gtp.or.kr/web/business/webBusinessView.do?page=1&schStrDiv=1&b_idx=172252&schStr=&schSdt=&schEdt=&schBusinesscd=&schBusinesscdDetail=&schAreacd=&schBusinessdivcd=&schBusinessdivcdDetail=&schSupportdiv=&schCon=0&schStr2=&pageUnit=10"
+      }
+    },
+    {
+      "id": "nab-bf5890a720",
+      "title": "충남테크노파크, 반도체 FOWLP 소부장 기술·사업화 컨설팅 및 기술서비스 지원",
+      "summary": "충청남도가 소관하고 충남테크노파크가 수행하는 「FOWLP 소부장 테스트베드 구축」 기업지원 프로그램 공고다. 반도체 첨단 패키징 분야 기업의 기술개발 및 사업화를 위해 수요기업과 컨설팅 전문기업을 모집하며, FOWLP 산업 기술·사업화 맞춤형 지원으로 기술·사업화 컨설팅(기업당 최대 8,000천원)과 시험·평가, 기술지도, 애로기술 지원 등 기술서비스를 제공한다. 신청기간은 지원별 상이하다.",
+      "sources": [
+        {
+          "publisher": "기업마당",
+          "title": "반도체 FOWLP 소부장 테스트베드 구축 기업지원 프로그램 공고",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124556",
+          "published_at": "2026-07-21"
+        }
+      ],
+      "grant": {
+        "sponsor": "충청남도",
+        "executor": "충남테크노파크",
+        "target": "중소기업",
+        "period": "지원별 상이"
+      }
+    }
+  ]
+}
