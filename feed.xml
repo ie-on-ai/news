@@ -5,7 +5,14 @@
   <link href="https://ie-on-ai.github.io/news/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://ie-on-ai.github.io/news/" rel="alternate" type="text/html"/>
   <id>https://ie-on-ai.github.io/news/</id>
-  <updated>2026-12-23T03:14:43+00:00</updated>
+  <updated>2026-12-24T03:31:55+00:00</updated>
+  <entry>
+    <title>2026년 12월 24일 (목) AX 뉴스 (14건)</title>
+    <link href="https://ie-on-ai.github.io/news/2026-12-24/" rel="alternate" type="text/html"/>
+    <id>https://ie-on-ai.github.io/news/2026-12-24/</id>
+    <updated>2026-12-24T03:31:55+00:00</updated>
+    <summary>OpenAI Skydive 스트리밍 루프 분석: 26배 클릭 반응의 실체와 로봇 VLA 시사점 / 아이언오토메이션, AI PLC·텍스트 HMI·3D 트윈 통합 CNC 데모 공개 / MIT Han Lab, 시뮬레이션 강화학습으로 로봇을 제어하는 오픈소스 후학습 엔진 'PEAR' 공개 / Qwen 4 프리뷰 초기 핸즈온 평가: 에이전트 코딩 완성도와 토큰 효율성 점검 / Claude Opus 5.6·Sonnet 5.6, 5종 단일 프롬프트 빌드 실전 시연과 숨은 API 비용·제약</summary>
+  </entry>
   <entry>
     <title>2026년 12월 23일 (수) AX 뉴스 (8건)</title>
     <link href="https://ie-on-ai.github.io/news/2026-12-23/" rel="alternate" type="text/html"/>
